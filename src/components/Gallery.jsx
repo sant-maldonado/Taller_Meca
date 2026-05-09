@@ -1,17 +1,14 @@
-const galleryItems = [
-  {
-    src: 'https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=80',
-    alt: 'Mecanico revisando motor en taller',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=900&q=80',
-    alt: 'Auto en elevador durante reparacion',
-  },
-  {
-    src: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=900&q=80',
-    alt: 'Detalle de rueda durante alineacion',
-  },
-]
+const galleryFiles = ['01.jpeg', '02.avif', '03.jpg','04.avif']
+
+function formatAltFromPath(fileName) {
+  const baseName = fileName.replace(/\.[^.]+$/, '') || 'trabajo'
+  return baseName.replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim()
+}
+
+const galleryItems = galleryFiles.map((fileName) => ({
+  src: `/fotos/${fileName}`,
+  alt: formatAltFromPath(fileName),
+}))
 
 function Gallery() {
   return (
@@ -21,6 +18,11 @@ function Gallery() {
         <p className="section-subtitle">
           Algunos de los servicios realizados en nuestro taller.
         </p>
+        {galleryItems.length === 0 && (
+          <p className="section-subtitle">
+            Agrega imagenes en <code>public/fotos</code> y actualiza la lista de archivos.
+          </p>
+        )}
         <div className="gallery-grid">
           {galleryItems.map((item) => (
             <figure key={item.src} className="gallery-card">
