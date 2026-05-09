@@ -7,7 +7,7 @@ function Hero() {
       <div className="container hero-content">
         <p className="eyebrow">Taller Mecanico de Confianza</p>
         <h1>
-          Expertos en <span>Reparacion de Automoviles</span>
+          <span>Reparacion de Autos y Motos</span>
         </h1>
         <p className="hero-copy">
           Mantenimiento, diagnostico y servicio integral para que tu vehiculo

@@ -10,14 +10,14 @@ const services = [
     description: 'Cambio de aceite, frenos, filtros y mantenimiento express.',
   },
   {
-    icon: '⚙️',
-    title: 'Alineacion y Balanceo',
-    description: 'Correccion de ruedas para un manejo mas seguro y estable.',
+    icon: '🛞',
+    title: 'Ventas de Neumaticos',
+    description: 'Ventas y colocacion de neumaticos, calidad japonesa.',
   },
   {
-    icon: '📋',
-    title: 'Revision Completa',
-    description: 'Chequeo preventivo antes de viajes o verificaciones tecnicas.',
+    icon: '🚗', 
+    title: 'Lavadero',
+    description: 'Lavado, aspirado y pulido de autos y motos.',
   },
 ]
 

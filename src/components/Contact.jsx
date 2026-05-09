@@ -19,9 +19,6 @@ function Contact() {
           >
             Escribir por WhatsApp
           </a>
-          <a className="btn btn-secondary" href={contact.phoneTelLink}>
-            Llamar ahora
-          </a>
         </div>
       </div>
     </section>

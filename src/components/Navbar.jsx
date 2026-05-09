@@ -17,8 +17,8 @@ function Navbar() {
             🔧
           </span>
           <span>
-            <strong>Taller Mecanico</strong>
-            <small>Autoservicio</small>
+            <strong>Taller Damian</strong>
+            {/* <small>Autoservicio</small> */}
           </span>
         </a>
 

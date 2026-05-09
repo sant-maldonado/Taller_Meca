@@ -7,14 +7,18 @@ function Location() {
         <article className="location-card">
           <h2>Contactanos</h2>
           <p>
-            <strong>Direccion:</strong> Calle Falsa 123, Ciudad
+            <strong>Direccion:</strong> Cochabamba 3476, Ciudad Rosario
           </p>
           <p>
-            <strong>Horario:</strong> Lunes a Viernes 8:00 - 18:00
+            <strong>Horario:</strong> Lunes a Viernes 8:30 - 17:00 hs
           </p>
           <p>
-            <strong>Sabados:</strong> 9:00 - 13:00
+            <strong>Instagram:</strong> <a href="https://www.instagram.com/taller.damian/" target="_blank" rel="noreferrer">taller.damian</a>
           </p>
+          <p>
+            <strong>Email:</strong> taller.damian@gmail.com
+          </p>
+          
           <p>
             <strong>Telefono:</strong> {contact.phoneDisplay}
           </p>
@@ -25,7 +29,7 @@ function Location() {
           <iframe
             title="Mapa del taller"
             loading="lazy"
-            src="https://www.google.com/maps?q=Buenos%20Aires&output=embed"
+            src="https://www.google.com/maps?q=Rosario,+Santa+Fe,+Argentina&output=embed"   
           />
         </article>
       </div>
